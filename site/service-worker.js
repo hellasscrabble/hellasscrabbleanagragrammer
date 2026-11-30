@@ -1,4 +1,4 @@
-const CACHE_NAME = "hellas-scrabble-anagrammer-v54";
+const CACHE_NAME = "hellas-scrabble-anagrammer-v55";
 const APP_FILES = [
   "./",
   "./index.html",
