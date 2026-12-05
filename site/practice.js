@@ -1,6 +1,6 @@
 "use strict";
 
-const DICTIONARY_URL = "./data/words.tsv?v=20261204-2";
+const DICTIONARY_URL = "./data/words.tsv?v=20261205-1";
 const alphabet = Array.from("ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩ");
 const letterCount = document.querySelector("#letter-count");
 const wildcardCount = document.querySelector("#wildcard-count");
