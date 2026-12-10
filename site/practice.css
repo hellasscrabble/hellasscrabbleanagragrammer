@@ -6,9 +6,16 @@
 .practice-options label, .answer-form > label { display: grid; gap: 7px; color: var(--blue-dark); font-weight: 700; }
 .practice-options select, #practice-answer { min-height: 46px; border: 1px solid #a9c4db; border-radius: 9px; padding: 8px 12px; background: var(--surface-blue); color: var(--blue-dark); font: inherit; }
 .practice-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
-.letter-rack { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; min-height: 78px; margin: 22px 0 6px; }
-.rack-tile { display: grid; place-items: center; width: clamp(42px, 9vw, 58px); height: clamp(48px, 10vw, 64px); border: 1px solid #e4ca67; border-radius: 9px; background: var(--yellow); color: var(--blue-dark); box-shadow: 0 2px 4px #214b7018; font-size: clamp(1.35rem, 4vw, 1.8rem); font-weight: 800; user-select: none; }
+.tile-help { margin: 18px 0 2px; color: var(--muted); font-size: .9rem; text-align: center; }
+.letter-rack, .answer-rack { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 8px; min-height: 78px; padding: 8px; border: 1px dashed #bfd6e9; border-radius: 12px; background: var(--surface-blue); transition: background .12s ease, border-color .12s ease; }
+.letter-rack { margin: 8px 0; }
+.answer-rack { min-height: 70px; border-style: solid; border-color: #e4ca67; background: #fffaf0; }
+.drop-zone.is-drop-target { border-color: var(--blue); background: #e5f2fc; }
+.rack-tile { display: grid; place-items: center; width: clamp(42px, 9vw, 58px); height: clamp(48px, 10vw, 64px); border: 1px solid #e4ca67; border-radius: 9px; background: var(--yellow); color: var(--blue-dark); box-shadow: 0 2px 4px #214b7018; font-size: clamp(1.35rem, 4vw, 1.8rem); font-weight: 800; user-select: none; cursor: grab; touch-action: none; }
+.rack-tile:active { cursor: grabbing; }
+.rack-tile:focus-visible { outline: 3px solid #2f659055; outline-offset: 2px; }
 .rack-tile.is-wildcard { background: #e4f0fa; border-color: #bfd6e9; }
+.rack-placeholder { color: #91a9bc; font-size: .92rem; pointer-events: none; }
 .practice-panel > .status { text-align: center; }
 .answer-form { margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--line); }
 .answer-controls { display: flex; gap: 9px; margin-top: 8px; }

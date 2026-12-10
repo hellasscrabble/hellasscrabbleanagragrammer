@@ -41,7 +41,11 @@
         <button id="new-rack-button" class="button button-primary" type="button" disabled>Νέα γράμματα</button>
         <button id="shuffle-button" class="button button-secondary" type="button" disabled>Ανακάτεμα</button>
       </div>
-      <div id="letter-rack" class="letter-rack" aria-label="Γράμματα για αναγραμματισμό" aria-live="polite"></div>
+      <p class="tile-help">Πάτησε ή σύρε γράμματα στο πλαίσιο απάντησης. Πάτησε ένα επιλεγμένο γράμμα για να το αφαιρέσεις ή σύρε το πίσω.</p>
+      <div id="letter-rack" class="letter-rack drop-zone" data-drop-zone="rack" role="group" aria-label="Διαθέσιμα γράμματα" aria-live="polite"></div>
+      <div id="answer-rack" class="answer-rack drop-zone" data-drop-zone="answer" role="group" aria-label="Γράμματα απάντησης">
+        <span id="answer-rack-hint" class="rack-placeholder">Σύρε γράμματα εδώ</span>
+      </div>
       <p id="practice-status" class="status" role="status" aria-live="polite">Φόρτωση λεξικού…</p>
 
       <form id="answer-form" class="answer-form" hidden>
